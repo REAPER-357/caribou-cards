@@ -1,0 +1,6 @@
+{
+  "appId": "com.reaper357.cariboucards",
+  "appName": "Caribou Cards",
+  "webDir": "www",
+  "android": { "backgroundColor": "#000000" }
+}
