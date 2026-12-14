@@ -25,4 +25,4 @@ node_modules/
 *.jks
 *.keystore
 
-# Never ignore www/ or www/css/app.css. The PWA needs them.
+# Never ignore www/ or www/css/app.css. The generated css and icons are committed so GitHub Pages works from main.
